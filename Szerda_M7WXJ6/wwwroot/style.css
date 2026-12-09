@@ -1,0 +1,72 @@
+﻿body
+{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f2f4f8;
+}
+
+header
+{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 20px;
+    background-color: #1f4e8c;
+    color: white;
+}
+
+nav a
+{
+    margin: 10px;
+    color: #1f4e8c;
+}
+
+main
+{
+    padding: 20px;
+}
+
+.kartyak
+{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+.kartya
+{
+    background-color: white;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.kartya img
+{
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+}
+
+.tele
+{
+    color: red;
+    font-weight: bold;
+}
+
+table {
+    border-collapse: collapse;
+    background-color: white;
+}
+
+td, th
+{
+    border: 1px solid #ccc;
+    padding: 5px 10px;
+}
+
+footer
+{
+    text-align: center;
+    padding: 10px;
+    color: gray;
+}
+

@@ -1,0 +1,39 @@
+﻿<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="utf-8" />
+    <title>Edzőterem</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header>
+        <h1>Edzőterem</h1>
+        <div id="idojaras"></div>
+    </header>
+
+    <nav>
+        <a href="#edzesek">Edzések</a>
+        <a href="#vendegek">Vendégek</a>
+    </nav>
+
+    <main>
+        <h2 id="edzesek">Edzések</h2>
+        <p id="arfolyam"></p>
+        <div id="edzesLista" class="kartyak"></div>
+
+        <h2 id="vendegek">Vendégek</h2>
+        <input id="kereso" type="text" placeholder="Keresés név alapján..." />
+        <table>
+            <thead>
+                <tr><th>Név</th><th>E-mail</th><th>Telefon</th><th>Bérlet</th></tr>
+            </thead>
+            <tbody id="vendegTabla"></tbody>
+        </table>
+    </main>
+
+    <footer>Edzőterem – 3. ZH projekt</footer>
+
+    <script src="hozott.js"></script>
+    <script src="vizsga.js"></script>
+</body>
+</html>

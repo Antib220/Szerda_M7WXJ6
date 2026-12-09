@@ -1,0 +1,6 @@
+@Szerda_M7WXJ6_HostAddress = http://localhost:5281
+
+GET {{Szerda_M7WXJ6_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
